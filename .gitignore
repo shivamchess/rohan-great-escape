@@ -1,0 +1,8 @@
+# Godot 4 cache & local builds
+.godot/
+*.import
+build/
+export_credentials.cfg
+.nomedia
+__pycache__/
+*.pyc
